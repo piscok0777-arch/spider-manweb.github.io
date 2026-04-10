@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spider-Man Multiverse</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: white;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 30px;
+            background: rgba(0,0,0,0.6);
+            backdrop-filter: blur(10px);
+        }
+
+        .navbar h2 {
+            margin: 0;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+        }
+
+        /* TITLE */
+        h1 {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        p {
+            text-align: center;
+            opacity: 0.8;
+        }
+
+        /* CARD */
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 30px;
+        }
+
+        .card {
+            width: 200px;
+            border-radius: 15px;
+            overflow: hidden;
+            background: #1a1a1a;
+            text-align: center;
+            transition: 0.3s;
+            animation: fadeIn 1s ease forwards;
+        }
+
+        .card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            margin: 10px 0;
+        }
+
+        /* HOVER EFFECT */
+        .card:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 0 20px red;
+        }
+
+        /* WARNA TIAP KARAKTER */
+        .peter:hover { box-shadow: 0 0 25px red; }
+        .miles:hover { box-shadow: 0 0 25px purple; }
+        .gwen:hover { box-shadow: 0 0 25px pink; }
+        .miguel:hover { box-shadow: 0 0 25px cyan; }
+
+        /* ANIMASI */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        a {
+            text-decoration: none;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <h2>🕷️ SpiderVerse</h2>
+        <div>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+        </div>
+    </div>
+
+    <!-- TITLE -->
+    <h1>Spider-Man Multiverse</h1>
+    <p>Pilih karakter favoritmu 🔥</p>
+
+    <!-- CARD -->
+    <div class="container">
+
+        <a href="peter.html">
+            <div class="card peter">
+                <img src="peter parker.jpeg">
+                <h3>Peter Parker</h3>
+            </div>
+        </a>
+
+        <a href="miles.html">
+            <div class="card miles">
+                <img src="miles morales.jpeg">
+                <h3>Miles Morales</h3>
+            </div>
+        </a>
+
+        <a href="gwen.html">
+            <div class="card gwen">
+                <img src="spider gwen.jpeg">
+                <h3>Spider-Gwen</h3>
+            </div>
+        </a>
+
+        <a href="miguel.html">
+            <div class="card miguel">
+                <img src="miguel spider.jpeg">
+                <h3>Miguel O'Hara</h3>
+            </div>
+        </a>
+
+    </div>
+
+</body>
+</html>
